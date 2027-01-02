@@ -1094,8 +1094,8 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 catalog in craft-i18n#816 does not have. The English was checked against `deckcraft@d188f9f8`, and for 3
 shared-widget rows against `craft-libs@38fd6de2`. Lucas Batista (@batistalucasv), a native speaker, wrote and
 reviewed them with AI assistance for craft-i18n#644 to craft-i18n#647, from the plain meaning of the English
-(clean-room). 3 of them were corrected afterwards with Claude Code and have not been reviewed since; they are
-listed in `drafts/pt-br/deckcraft.tsv`. `Pitch` was also corrected afterwards, with
+(clean-room). 5 of them were corrected afterwards, 3 with Claude Code and 2 by @dotCooCoo, AI-assisted, and have
+not been reviewed since; they are listed in `drafts/pt-br/deckcraft.tsv`. `Pitch` was also corrected afterwards, with
 wording chosen by Lucas Batista.
 
 ## CADCraft: Hebrew current catalog reconciliation (2026-11-27)
@@ -1744,11 +1744,11 @@ the plain meaning of the English (clean-room), AI-assisted. No native-speaker re
 
 ## PhotoCraft: Italian rows for strings added since storytold/craft-i18n#267
 
-Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `locales/it/photocraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at PhotoCraft `e20e9a9` and are not already proposed in storytold/craft-i18n#264, #267 or #289. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Penna, Sfumino, Tavola da disegno, Set di dati, Cronologia); no other product's localisation was consulted or copied.
+Fabio D'Alessandro (@fabiodalez-dev) wrote 253 new Italian (`it`) rows in `locales/it/photocraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at PhotoCraft `e20e9a9` and are not already proposed in storytold/craft-i18n#264, #267 or #289. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Penna, Sfumino, Tavola da disegno, Set di dati, Cronologia); no other product's localisation was consulted or copied. 5 of the rows were corrected afterwards, AI-assisted (`sorgente` in place of `origine`), and have not been reviewed since; they are listed in `drafts/it/photocraft.tsv`.
 
 ## WordCraft: Italian rows for strings added since storytold/craft-i18n#267
 
-Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied.
+Fabio D'Alessandro (@fabiodalez-dev) wrote 114 new Italian (`it`) rows in `locales/it/wordcraft.tsv`, AI-assisted and reviewed row by row by the translator, a native speaker. They cover the interface strings that had no Italian row at WordCraft `8a047c33` and are not already proposed in storytold/craft-i18n#267. Every row was written from the plain meaning of the English, in the terms the catalogs already use (Revisioni, Stampa unione, Tabella Design, Record); no other product's localisation was consulted or copied. `Stop color` was corrected afterwards, AI-assisted, and has not been reviewed since; it is listed in `drafts/it/wordcraft.tsv`.
 
 ## Brazilian Portuguese rows left in English in six catalogs (2026-12-25)
 
@@ -2505,3 +2505,19 @@ which a draft list cannot name.
 
 36 rows in `locales/ko/texturecraft.tsv`, written from the plain meaning of
 the English by Claude Code (Opus 5.6). AI-written, not reviewed by a native speaker; the rows are listed as Drafts.
+
+## Hebrew, Japanese and Brazilian Portuguese: wording corrections (2027-01-02)
+
+9 corrected rows by @dotCooCoo, AI-assisted, written from the plain meaning of the English:
+
+- `he`, PhotoCraft: three rows call a drawing tablet `טאבלט`, the word the catalog's other tablet rows use. They used
+  the catalog's word for an artboard.
+- `he`, VectorCraft: the message about an unknown proof target uses the words of the Proof Setup menu.
+- `ja`, encoderCraft: `Add Stitched Sequence…` and `Stitched Sequence` use `連結`, as the catalog's other stitching
+  rows do.
+- `ja`, AniCraft: the help text about folders names the two buttons that move a layer as the buttons are labeled.
+- `pt-br`, DeckCraft: `Large checkerboard` and `Small checkerboard` use the shared catalog's words for a
+  checkerboard.
+
+No native speaker has reviewed the rows. All are listed as Drafts except the Hebrew help text with an `@id` context,
+which a draft list cannot name.

@@ -71,7 +71,7 @@
 	Add Output Target	出力ターゲットを追加
 	Add output target to selected job(s)	選択したジョブに出力ターゲットを追加
 	Add Preset as Output	プリセットを出力として追加
-	Add Stitched Sequence…	クリップをつないで追加…
+	Add Stitched Sequence…	連結したシーケンスを追加…
 	Add this preset as an additional output target on selected job(s)	選択したジョブに、このプリセットの出力を追加
 	Add Watch Folder…	監視するフォルダーを追加…
 	Add Your First Watch Folder…	最初の監視フォルダーを追加…
@@ -558,7 +558,7 @@
 	Stitch into Queue	連結してキューに追加
 	Stitch Selected Clips into Sequence	選択したクリップを 1 つのシーケンスに連結
 	Stitch Selected Clips…	選択したクリップを連結…
-	Stitched Sequence	つなぎ合わせたシーケンス
+	Stitched Sequence	連結したシーケンス
 	Stop batch queue (Esc)	キューを停止 (Esc)
 	Stop Queue	キューを停止
 	stops	段

@@ -62,7 +62,7 @@
 	Show Only Crosshair While Painting	הצג רק צלב כוונת בעת ציור
 	Shows just a crosshair during a stroke, which keeps large brushes responsive.	מציג רק צלב כוונת במהלך משיכת המברשת כדי לשמור על תגובה מהירה של מברשות גדולות.
 	Sidecars	קובצי לוואי
-	Tablet Input	קלט מלוח ציור
+	Tablet Input	קלט מטאבלט
 	The brush outline marks the whole area the brush covers.	מתאר המברשת מסמן את כל השטח שהיא מכסה.
 	The brush outline marks where the brush paints at half strength.	מתאר המברשת מסמן את המקום שבו המברשת מציירת בעוצמה של 50%.
 	The color of the line that joins a smoothed stroke to the pointer.	צבע הקו המחבר משיכת מברשת שעברה החלקה לסמן.
@@ -71,7 +71,7 @@
 	Use sidecars, write only on Done	השתמש בקובצי לוואי, כתוב רק בלחיצה על בוצע
 	Whether to show inactive Artboard guides	קובע אם יוצגו קווים מנחים של לוחות ציור לא פעילים
 	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	כאשר ההחלקה גורמת למשיכת המברשת להשתרך אחרי הסמן, קו מחבר ביניהם.
-	WinTab reads pressure, tilt, rotation and the eraser end from the tablet driver. Turn off Windows Ink in your tablet's software utility (for example Wacom Center) before using it.	WinTab קורא את הלחץ, ההטיה, הסיבוב וקצה המחק ממנהל ההתקן של לוח הציור. לפני השימוש בו, כבה את Windows Ink בכלי ההגדרות של הלוח (למשל Wacom Center).
+	WinTab reads pressure, tilt, rotation and the eraser end from the tablet driver. Turn off Windows Ink in your tablet's software utility (for example Wacom Center) before using it.	WinTab קורא את הלחץ, ההטיה, הסיבוב וקצה המחק ממנהל ההתקן של הטאבלט. לפני השימוש בו, כבה את Windows Ink בכלי ההגדרות של הטאבלט (למשל Wacom Center).
 @id	setting.export.lastFolder	תיקייה אחרונה
 @id	setting.fileHandling.pdfDpi	רזולוציית PDF (DPI)
 @id	setting.fileHandling.pdfFirstPage	עמוד ראשון ב-PDF
@@ -80,7 +80,7 @@
 @id	setting.rawDefaults.openInCameraRaw	פתח בפיתוח RAW
 @id	setting.tools.disableBrushOpacityOnHud	בטל שינוי של אטימות המברשת בתנועה אנכית ב-HUD
 @id	setting.tools.eraseWithBrushTipOnStylusEraser	השתמש בקצה מברשת הציור בעת מחיקה במחק העט
-@id	setting.tools.eraseWithBrushTipOnStylusEraser.help	בלוח ציור עם עט, השתמש בקצה מברשת הציור הפעילה בעת מחיקה במחק שבקצה העט.
+@id	setting.tools.eraseWithBrushTipOnStylusEraser.help	בטאבלט עם עט, השתמש בקצה מברשת הציור הפעילה בעת מחיקה במחק שבקצה העט.
 @id	setting.tools.showReferencePoint	הצג נקודת ייחוס בעת שינוי צורה
 @id	settingsPage.rawDefaults	ברירות מחדל לפיתוח RAW
 @id	preferences.cannotOk	עדיין אי אפשר להחיל את ההגדרות האלה.

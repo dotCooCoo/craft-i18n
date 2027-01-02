@@ -17,6 +17,7 @@
 	Horizontal In
 	Horizontal Out
 	Inserted {} slides
+	Large checkerboard
 	No recent presentations match “{}”.
 	No sound: {err}
 	No themes or templates match “{}”.
@@ -28,6 +29,7 @@
 	Shape {}
 	Slide {} changed
 	Slide {} deleted
+	Small checkerboard
 	Stopped opening {}
 	Style {i}
 	Text: {text}

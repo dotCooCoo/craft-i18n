@@ -150,7 +150,7 @@
 	Fit stage in window	ステージをウィンドウに合わせる
 	Fits smooth curves to the stroke, keeping sharp corners.	ストロークに滑らかな曲線を当てはめ、鋭い角は維持します。
 	fixed	固定
-	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	フォルダーはフレームではなくレイヤーを格納します。フォルダーを非表示またはロックすると、中のすべてが非表示またはロックされます。UpとDownでレイヤーをフォルダー内に移動できます。
+	Folders hold layers, not frames. Hiding or locking the folder hides or locks everything in it; move layers in under it with Up and Down.	フォルダーはフレームではなくレイヤーを格納します。フォルダーを非表示またはロックすると、中のすべてが非表示またはロックされます。「レイヤーを上へ移動」と「レイヤーを下へ移動」で、レイヤーをフォルダー内に移動できます。
 	Follows the hand closely with little smoothing.	手の動きにほとんど補正をかけず、忠実に追従します。
 	Font “{name}” is not installed; using the bundled font	フォント「{name}」がインストールされていないため、同梱のフォントを使用します
 	Frame Label	フレームラベル

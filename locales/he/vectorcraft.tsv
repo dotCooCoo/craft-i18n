@@ -11810,7 +11810,7 @@ variable-kind	Unknown	לא ידוע
 @msg	unknown preset `{name}`: not a built-in or saved preset (see imageTrace.presets)	הגדרה קבועה מראש לא מוכרת `{name}`: אינה הגדרה מובנית או שמורה (ראו imageTrace.presets)
 @msg	unknown profile {id} (see stroke.widthProfile.list)	פרופיל לא מוכר {id} (ראו stroke.widthProfile.list)
 @msg	unknown proof target `{target}`	יעד הדמיית הדפסה לא ידוע `{target}`
-@msg	unknown proof target `{t}`	יעד הגהה לא מוכר `{t}`
+@msg	unknown proof target `{t}`	יעד הדמיית הדפסה לא ידוע `{t}`
 @msg	unknown quotes key `{k}` (double, single)	מפתח quotes לא מוכר `{k}` (double, single)
 @msg	unknown reduction `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform or document)	הפחתת צבעים לא מוכרת `{reduction}` (selective, perceptual, adaptive, web, gray, blackWhite, uniform או document)
 @msg	unknown resolution `{v}`	רזולוציה לא מוכרת `{v}`
